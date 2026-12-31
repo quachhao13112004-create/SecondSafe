@@ -1,0 +1,2160 @@
+{
+  "schema_version": 1,
+  "model": "project.yaml",
+  "tasks": {
+    "TASK-001": {
+      "execution": "done",
+      "relevance": "superseded",
+      "detail": "Historical empty scaffold superseded by D-009/D-010 migration; original evidence retained; current schema and boot regression checks pass in TASK-003",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "in_progress",
+          "note": "Scaffold started"
+        },
+        {
+          "date": "2026-09-24",
+          "execution": "verifying",
+          "note": "Evidence run-01 recorded"
+        },
+        {
+          "date": "2026-09-24",
+          "execution": "done",
+          "note": "All 12 criteria pass under the manual completion policy"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "needs_revalidation",
+          "note": "npm test fails during app import with Router.use() requires a middleware function after PR #1; historical outputs retained"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "HTTP boot regression repaired by TASK-003; empty-stub scaffold is a historical stage, explicitly superseded by the full-stack migration; schema contract survives"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-001/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-001.md",
+      "criteria": {
+        "AC-SYS-06-1": "pass",
+        "AC-SYS-06-2": "pass",
+        "AC-NFR-SEC-02-4": "pass",
+        "AC-NFR-SEC-08-1": "pass",
+        "AC-NFR-REL-05-1": "pass",
+        "AC-NFR-PERF-02-1": "pass",
+        "AC-NFR-COMP-02-1": "pass",
+        "AC-NFR-MNT-01-1": "pass",
+        "AC-NFR-MNT-01-2": "pass",
+        "AC-NFR-MNT-02-1": "pass",
+        "AC-NFR-MNT-04-1": "pass",
+        "AC-NFR-MNT-05-1": "pass"
+      },
+      "superseded_by": "TASK-053"
+    },
+    "TASK-002": {
+      "execution": "done",
+      "relevance": "current",
+      "detail": "MongoDB 7.0.24 replica-set verification passes: all five scripts, 16-model indexes, seeded data and hashed admin; 43 backend tests pass",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "ready",
+          "note": "TASK-001 done"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "in_progress",
+          "note": "Disposable MongoDB runner installed outside the repository; no existing database used"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Original runner outputs recorded; applicable criteria checked"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "Manual configuration/data-operations completion on concrete tests; no calibrated domain confidence claim"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-002/run-02/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-002.md",
+      "criteria": {
+        "AC-SYS-06-3": "pass",
+        "AC-NFR-PERF-02-2": "pass"
+      }
+    },
+    "TASK-003": {
+      "execution": "done",
+      "relevance": "current",
+      "detail": "HTTP platform/scaffold manually verified: 23 tests pass; orders fail closed while guards are unavailable; no domain-confidence claim",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "ready",
+          "note": "TASK-001 done"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "in_progress",
+          "note": "Repair proceeds despite TASK-001 needing revalidation because this task recovers the failing prerequisite"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "All 23 HTTP/schema tests, syntax and logging scan pass"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "Manual platform/scaffold completion on concrete checks; calibrated domain auto-gate not claimed"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-003/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-003.md",
+      "criteria": {
+        "AC-NFR-SEC-11-1": "pass",
+        "AC-NFR-REL-06-1": "pass",
+        "AC-NFR-PERF-01-1": "pass",
+        "AC-NFR-PERF-04-1": "pass",
+        "AC-NFR-USA-01-1": "pass",
+        "AC-NFR-OBS-01-1": "pass"
+      }
+    },
+    "TASK-004": {
+      "execution": "done",
+      "relevance": "current",
+      "detail": "Validated baseline money/time defaults and documented environment overrides; all 43 backend tests pass",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "ready",
+          "note": "TASK-001 done"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "in_progress",
+          "note": "Configuration-only task; proposed product decisions retain baseline values"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Original runner outputs recorded; applicable criteria checked"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "Manual configuration/data-operations completion on concrete tests; no calibrated domain confidence claim"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "needs_revalidation",
+          "note": "Fixed OTP attempt limit added by TASK-007; original evidence retained"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "Manual configuration revalidation: previous settings unchanged and 84 backend tests pass"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "needs_revalidation",
+          "note": "Rate-limit defaults added by TASK-008; original evidence retained"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "Manual configuration revalidation: previous values unchanged and 107 backend tests pass"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-004/run-01/report.json",
+        ".project/evidence/TASK-004/run-02/report.json",
+        ".project/evidence/TASK-004/run-03/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-004.md",
+      "criteria": {
+        "AC-NFR-BIZ-01-1": "pass",
+        "AC-NFR-BIZ-02-1": "pass"
+      }
+    },
+    "TASK-005": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "62 backend tests and 12 real-MongoDB HTTP assertions pass; calibrated automatic gate is inconclusive; acceptance policy/review pending",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "in_progress",
+          "note": "Adapt WDP JWT/middleware contracts with current database role checks and explicit HS256 validation"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Concrete behavioral/AST evidence passes; missing calibrated confidence prevents automatic completion and dependent advancement"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-005/run-02/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-005.md",
+      "criteria": {
+        "AC-AUTH-09-1": "inconclusive",
+        "AC-AUTH-09-2": "inconclusive",
+        "AC-NFR-SEC-03-1": "inconclusive"
+      }
+    },
+    "TASK-006": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-005",
+      "history": []
+    },
+    "TASK-007": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "in_progress",
+          "detail": "Implementing bounded SMTP delivery and an atomic one-time-code store interface"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-007/run-03/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-007.md",
+      "criteria": {
+        "AC-NOTI-04-1": "inconclusive",
+        "AC-NFR-SEC-05-2": "inconclusive",
+        "AC-NFR-REL-04-1": "inconclusive",
+        "AC-NFR-INT-01-1": "inconclusive"
+      }
+    },
+    "TASK-008": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "in_progress",
+          "note": "Authentication request limits and replaceable counter store"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-008/run-03/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-008.md",
+      "criteria": {
+        "AC-NFR-SEC-05-1": "inconclusive"
+      }
+    },
+    "TASK-009": {
+      "execution": "in_progress",
+      "relevance": "current",
+      "detail": "Image and evidence uploads validated by extension and file signature; evidence is still served from the public uploads path (AC-NFR-SEC-09-2 not met)",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Image and evidence uploads validated by extension and file signature; evidence is still served from the public uploads path (AC-NFR-SEC-09-2 not met)"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-009/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-009.md",
+      "criteria": {
+        "AC-PROD-02-1": "inconclusive",
+        "AC-RPT-05-1": "inconclusive",
+        "AC-NFR-SEC-09-1": "inconclusive",
+        "AC-NFR-SEC-09-2": "fail"
+      }
+    },
+    "TASK-010": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-005",
+      "history": []
+    },
+    "TASK-011": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-007, TASK-008",
+      "history": []
+    },
+    "TASK-012": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-006, TASK-008",
+      "history": []
+    },
+    "TASK-013": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-006",
+      "history": []
+    },
+    "TASK-014": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-007, TASK-008, TASK-010, TASK-012",
+      "history": []
+    },
+    "TASK-015": {
+      "execution": "todo",
+      "relevance": "retired",
+      "detail": "Retired under D-012: the pinned WDP login returns a JWT directly and exposes no per-user two-factor setting. Preserve dormant compatibility code and schemas; do not add a new opt-in feature.",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "blocked",
+          "note": "Depends on proposed decision D-101"
+        },
+        {
+          "date": "2026-10-11",
+          "execution": "todo",
+          "relevance": "retired",
+          "note": "Retired under D-012: the pinned WDP login returns a JWT directly and exposes no per-user two-factor setting. Preserve dormant compatibility code and schemas; do not add a new opt-in feature."
+        }
+      ],
+      "retirement_decision": "D-012"
+    },
+    "TASK-016": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-005, TASK-009",
+      "history": []
+    },
+    "TASK-017": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "in_progress",
+          "note": "Started migration from WDP category API"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Behavioral tests and bounded AST/complexity review recorded; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-017/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-017.md",
+      "criteria": {
+        "AC-PROD-08-1": "inconclusive"
+      }
+    },
+    "TASK-018": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Create, edit, soft delete and visibility implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Create, edit, soft delete and visibility implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-018/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-018.md",
+      "criteria": {
+        "AC-PROD-01-1": "inconclusive",
+        "AC-PROD-01-2": "inconclusive",
+        "AC-PROD-01-3": "inconclusive",
+        "AC-PROD-01-4": "inconclusive",
+        "AC-PROD-03-1": "inconclusive",
+        "AC-PROD-04-1": "inconclusive",
+        "AC-PROD-05-1": "inconclusive"
+      }
+    },
+    "TASK-019": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "My-listings, owner detail view and the public seller filter implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "My-listings, owner detail view and the public seller filter implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-019/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-019.md",
+      "criteria": {
+        "AC-PROD-06-1": "inconclusive",
+        "AC-PROD-07-1": "inconclusive"
+      }
+    },
+    "TASK-020": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-018",
+      "history": []
+    },
+    "TASK-021": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-018",
+      "history": []
+    },
+    "TASK-022": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-005, TASK-009, TASK-018",
+      "history": []
+    },
+    "TASK-023": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-010, TASK-022",
+      "history": []
+    },
+    "TASK-024": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-004, TASK-005",
+      "history": []
+    },
+    "TASK-025": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-024",
+      "history": []
+    },
+    "TASK-026": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-010, TASK-024",
+      "history": []
+    },
+    "TASK-027": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Business decision accepted from pinned WDP under D-012; awaiting the existing implementation dependencies.",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "blocked",
+          "note": "Depends on proposed decision D-102"
+        },
+        {
+          "date": "2026-10-11",
+          "execution": "todo",
+          "relevance": "current",
+          "note": "Business decision accepted from pinned WDP under D-012; awaiting the existing implementation dependencies."
+        }
+      ]
+    },
+    "TASK-028": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-024",
+      "history": []
+    },
+    "TASK-029": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Decision D-105 accepted under D-012. A single approval flow for admins and moderators is implemented and evidenced; criteria are inconclusive, so acceptance review is pending",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "blocked",
+          "note": "Depends on proposed decision D-105"
+        },
+        {
+          "date": "2026-10-11",
+          "execution": "todo",
+          "relevance": "current",
+          "note": "Business decision accepted from pinned WDP under D-012; awaiting the existing implementation dependencies."
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "blocked",
+          "note": "Implementation prepared for review in the task PR; the decision that blocks this task is still proposed"
+        },
+        {
+          "date": "2026-11-11",
+          "execution": "verifying",
+          "relevance": "current",
+          "note": "Decision D-105 is accepted under D-012; the implementation and evidence from the task PR now await acceptance review"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-029/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-029.md",
+      "criteria": {
+        "AC-PAY-06-1": "inconclusive",
+        "AC-PAY-06-2": "inconclusive"
+      }
+    },
+    "TASK-030": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-006, TASK-010, TASK-016, TASK-018",
+      "history": []
+    },
+    "TASK-031": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-022, TASK-030",
+      "history": []
+    },
+    "TASK-032": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-025, TASK-026, TASK-030",
+      "history": []
+    },
+    "TASK-033": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-025, TASK-032",
+      "history": []
+    },
+    "TASK-034": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-030",
+      "history": []
+    },
+    "TASK-035": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-033",
+      "history": []
+    },
+    "TASK-036": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Review creation, lists, statistics, edit and removal implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Review creation, lists, statistics, edit and removal implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-036/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-036.md",
+      "criteria": {
+        "AC-REV-01-1": "inconclusive",
+        "AC-REV-01-2": "inconclusive",
+        "AC-REV-02-1": "inconclusive",
+        "AC-REV-03-1": "inconclusive",
+        "AC-REV-04-1": "inconclusive",
+        "AC-REV-05-1": "inconclusive"
+      }
+    },
+    "TASK-037": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Report creation, own-report list, redacted detail and automatic restriction implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Report creation, own-report list, redacted detail and automatic restriction implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-037/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-037.md",
+      "criteria": {
+        "AC-RPT-01-1": "inconclusive",
+        "AC-RPT-01-2": "inconclusive",
+        "AC-RPT-02-1": "inconclusive",
+        "AC-RPT-03-1": "inconclusive",
+        "AC-RPT-03-2": "inconclusive",
+        "AC-RPT-04-1": "inconclusive"
+      }
+    },
+    "TASK-038": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Dispute opening, responses, follow-ups, return confirmation, lists and detail implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Dispute opening, responses, follow-ups, return confirmation, lists and detail implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-038/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-038.md",
+      "criteria": {
+        "AC-DSP-01-1": "inconclusive",
+        "AC-DSP-01-2": "inconclusive",
+        "AC-DSP-02-1": "inconclusive",
+        "AC-DSP-03-1": "inconclusive",
+        "AC-DSP-04-1": "inconclusive",
+        "AC-DSP-05-1": "inconclusive"
+      }
+    },
+    "TASK-039": {
+      "execution": "in_progress",
+      "relevance": "current",
+      "detail": "Revenue report implemented with unit and real-MongoDB evidence; the dashboard criterion AC-MOD-01-1 was not verified against the existing dashboard in this run",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Revenue report implemented with unit and real-MongoDB evidence; the dashboard criterion AC-MOD-01-1 was not verified against the existing dashboard in this run"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-039/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-039.md",
+      "criteria": {
+        "AC-ORD-12-2": "inconclusive",
+        "AC-MOD-01-1": "inconclusive",
+        "AC-MOD-08-1": "inconclusive"
+      }
+    },
+    "TASK-040": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Report queue, resolution and graded sanctions implemented with unit and real-MongoDB evidence; AC-MOD-07-1 needs the owner's reading of \"suspend\"; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Report queue, resolution and graded sanctions implemented with unit and real-MongoDB evidence; AC-MOD-07-1 needs the owner's reading of \"suspend\"; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-040/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-040.md",
+      "criteria": {
+        "AC-MOD-02-1": "inconclusive",
+        "AC-MOD-02-2": "inconclusive",
+        "AC-MOD-02-3": "inconclusive",
+        "AC-MOD-03-1": "inconclusive",
+        "AC-MOD-03-2": "inconclusive",
+        "AC-MOD-07-1": "inconclusive"
+      }
+    },
+    "TASK-041": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Order corrections through escrow and review moderation implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Order corrections through escrow and review moderation implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-041/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-041.md",
+      "criteria": {
+        "AC-MOD-04-1": "inconclusive",
+        "AC-MOD-04-2": "inconclusive",
+        "AC-MOD-05-1": "inconclusive",
+        "AC-MOD-05-2": "inconclusive"
+      }
+    },
+    "TASK-042": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Investigation, conversation, refund and release settlement and dispute violations implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Investigation, conversation, refund and release settlement and dispute violations implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-042/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-042.md",
+      "criteria": {
+        "AC-MOD-06-1": "inconclusive",
+        "AC-MOD-06-2": "inconclusive",
+        "AC-MOD-06-3": "inconclusive"
+      }
+    },
+    "TASK-043": {
+      "execution": "todo",
+      "relevance": "retired",
+      "detail": "Retired under D-012: WDP staff UI and controller accept only refund/release. Keep the dormant partial_refund enum under D-003; do not add split settlement.",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "blocked",
+          "note": "Depends on proposed decision D-106"
+        },
+        {
+          "date": "2026-10-11",
+          "execution": "todo",
+          "relevance": "retired",
+          "note": "Retired under D-012: WDP staff UI and controller accept only refund/release. Keep the dormant partial_refund enum under D-003; do not add split settlement."
+        }
+      ],
+      "retirement_decision": "D-012"
+    },
+    "TASK-044": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-005, TASK-006",
+      "history": []
+    },
+    "TASK-045": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-039, TASK-044",
+      "history": []
+    },
+    "TASK-046": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Payment timeout, automatic completion and late-shipping refund jobs implemented with unit and real-MongoDB evidence; the job lock is per process; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Payment timeout, automatic completion and late-shipping refund jobs implemented with unit and real-MongoDB evidence; the job lock is per process; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-046/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-046.md",
+      "criteria": {
+        "AC-SYS-01-1": "inconclusive",
+        "AC-SYS-02-1": "inconclusive",
+        "AC-SYS-03-1": "inconclusive",
+        "AC-NFR-REL-03-1": "inconclusive"
+      }
+    },
+    "TASK-047": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Decision D-107 accepted under D-012. A daily 03:00 job that soft-expires old listings is implemented and evidenced; criteria are inconclusive, so acceptance review is pending",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "blocked",
+          "note": "Depends on proposed decision D-107"
+        },
+        {
+          "date": "2026-10-11",
+          "execution": "todo",
+          "relevance": "current",
+          "note": "Business decision accepted from pinned WDP under D-012; awaiting the existing implementation dependencies."
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "blocked",
+          "note": "Implementation prepared for review in the task PR; the decision that blocks this task is still proposed"
+        },
+        {
+          "date": "2026-11-11",
+          "execution": "verifying",
+          "relevance": "current",
+          "note": "Decision D-107 is accepted under D-012; the implementation and evidence from the task PR now await acceptance review"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-047/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-047.md",
+      "criteria": {
+        "AC-SYS-04-1": "inconclusive"
+      }
+    },
+    "TASK-048": {
+      "execution": "todo",
+      "relevance": "retired",
+      "detail": "Retired under D-012: WDP publishes listings immediately with active/approved status. No pre-publication queue is part of baseline migration.",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "execution": "blocked",
+          "note": "Depends on proposed decision D-103"
+        },
+        {
+          "date": "2026-10-11",
+          "execution": "todo",
+          "relevance": "retired",
+          "note": "Retired under D-012: WDP publishes listings immediately with active/approved status. No pre-publication queue is part of baseline migration."
+        }
+      ],
+      "retirement_decision": "D-012"
+    },
+    "TASK-049": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-016, TASK-022, TASK-029, TASK-034, TASK-035, TASK-036, TASK-037, TASK-042, TASK-045",
+      "history": []
+    },
+    "TASK-050": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-029, TASK-040, TASK-041, TASK-042, TASK-045",
+      "history": []
+    },
+    "TASK-051": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-049",
+      "history": []
+    },
+    "TASK-052": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for TASK-049",
+      "history": []
+    },
+    "TASK-053": {
+      "execution": "done",
+      "relevance": "current",
+      "detail": "D-012 pins WDP parity: nine product choices accepted, three unshipped extensions retired, original criteria/IDs preserved; 110 backend tests and structural checks pass.",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "in_progress",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Structural validation and 73 remote issue authors checked"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "Documentation/manual completion policy; no domain-code correctness claim"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "Gitflow enforcement follow-up verified with installed-hook tests, all 11 open PR audits and explicit feature-to-main rejection; manual tooling/documentation completion"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "User removes branch namespace; renamed 12 task branches, replaced GitHub PR heads, synchronized delivery links/CI filters and verified direct Gitflow naming"
+        },
+        {
+          "date": "2026-10-11",
+          "execution": "in_progress",
+          "note": "Applying the user-authorized baseline parity amendment and reconciling retired extensions; original evidence retained."
+        },
+        {
+          "date": "2026-10-11",
+          "execution": "done",
+          "note": "D-012 pins WDP parity: nine product choices accepted, three unshipped extensions retired, original criteria/IDs preserved; 110 backend tests and structural checks pass."
+        },
+        {
+          "date": "2026-10-11",
+          "execution": "done",
+          "note": "Verified PR #103 authorship and develop target; retained canonical PR #88 and appended the parity follow-up to delivery links."
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-053/run-03/report.json",
+        ".project/evidence/TASK-053/run-04-gitflow/report.json",
+        ".project/evidence/TASK-053/run-05-branch-names/report.json",
+        ".project/evidence/TASK-053/run-06-baseline-parity/report.json",
+        ".project/evidence/TASK-053/run-07-parity-delivery/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-053.md",
+      "criteria": {
+        "AC-MIG-01-1": "pass"
+      }
+    },
+    "TASK-054": {
+      "execution": "done",
+      "relevance": "current",
+      "detail": "React shell installs from lockfile; 9 FE and 43 BE tests pass; production build and manual 360/1920 px checks pass",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "in_progress",
+          "note": "Migrate only foundational WDP assets and dependencies; feature screens remain assigned to later tasks"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "verifying",
+          "note": "Clean npm ci, nine UI/client tests, production build and browser observations recorded"
+        },
+        {
+          "date": "2026-10-09",
+          "execution": "done",
+          "note": "Manual frontend scaffold completion; no pending feature/domain acceptance claimed"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-054/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-054.md",
+      "criteria": {
+        "AC-WEB-01-1": "pass"
+      }
+    },
+    "TASK-055": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for dependencies and feature integration evidence",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        }
+      ]
+    },
+    "TASK-056": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for dependencies and feature integration evidence",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        }
+      ]
+    },
+    "TASK-057": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for dependencies and feature integration evidence",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        }
+      ]
+    },
+    "TASK-058": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-058/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-058.md",
+      "criteria": {
+        "AC-WEB-05-1": "inconclusive"
+      }
+    },
+    "TASK-059": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-059/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-059.md",
+      "criteria": {
+        "AC-WEB-06-1": "inconclusive"
+      }
+    },
+    "TASK-060": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for dependencies and feature integration evidence",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        }
+      ]
+    },
+    "TASK-061": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for dependencies and feature integration evidence",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        }
+      ]
+    },
+    "TASK-062": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-062/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-062.md",
+      "criteria": {
+        "AC-WEB-09-1": "inconclusive"
+      }
+    },
+    "TASK-063": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-063/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-063.md",
+      "criteria": {
+        "AC-WEB-10-1": "inconclusive"
+      }
+    },
+    "TASK-064": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-064/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-064.md",
+      "criteria": {
+        "AC-WEB-11-1": "inconclusive"
+      }
+    },
+    "TASK-065": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-065/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-065.md",
+      "criteria": {
+        "AC-WEB-12-1": "inconclusive"
+      }
+    },
+    "TASK-066": {
+      "execution": "in_progress",
+      "relevance": "current",
+      "detail": "Report dialog and dispute form wired and building; uploaded evidence is still publicly reachable, so the privacy part of AC-WEB-13-1 is not met",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Report dialog and dispute form wired and building; uploaded evidence is still publicly reachable, so the privacy part of AC-WEB-13-1 is not met"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-066/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-066.md",
+      "criteria": {
+        "AC-WEB-13-1": "fail"
+      }
+    },
+    "TASK-067": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-067/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-067.md",
+      "criteria": {
+        "AC-WEB-14-1": "inconclusive"
+      }
+    },
+    "TASK-068": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-068/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-068.md",
+      "criteria": {
+        "AC-WEB-15-1": "inconclusive"
+      }
+    },
+    "TASK-069": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-069/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-069.md",
+      "criteria": {
+        "AC-WEB-16-1": "inconclusive"
+      }
+    },
+    "TASK-070": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for dependencies and feature integration evidence",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        }
+      ]
+    },
+    "TASK-071": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-071/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-071.md",
+      "criteria": {
+        "AC-WEB-18-1": "inconclusive"
+      }
+    },
+    "TASK-072": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement on the migrated code base after the full WDP comparison"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Pages wired and building; behaviour is not covered by automated tests and was only partly observed in a browser"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Re-verified with a clean install after the manifest was reduced to the recharts line and the lockfile was regenerated with npm 10; run-01 used a lockfile the CI npm could not install"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-072/run-01/report.json",
+        ".project/evidence/TASK-072/run-02/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-072.md",
+      "criteria": {
+        "AC-WEB-19-1": "inconclusive"
+      }
+    },
+    "TASK-073": {
+      "execution": "todo",
+      "relevance": "current",
+      "detail": "Waiting for dependencies and feature integration evidence",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "execution": "todo",
+          "note": "Full-stack migration requested; implementation has not yet been verified"
+        }
+      ]
+    },
+    "TASK-075": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Payment reminder, abandonment tracking, cart reminder, reconciliation and the buyer and staff endpoints implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "todo",
+          "note": "Abandoned checkout requested on 2026-11-10; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement the abandoned checkout request"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Payment reminder, abandonment tracking, cart reminder, reconciliation and the buyer and staff endpoints implemented with unit and real-MongoDB evidence; automatic completion remains inconclusive without applicable calibration"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-075/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-075.md",
+      "criteria": {
+        "AC-ORD-13-1": "inconclusive",
+        "AC-ORD-13-2": "inconclusive",
+        "AC-ORD-13-3": "inconclusive",
+        "AC-ORD-13-4": "inconclusive",
+        "AC-ORD-13-5": "inconclusive"
+      }
+    },
+    "TASK-076": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Buyer list and staff recovery panel implemented with App tests and a browser observation; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "execution": "todo",
+          "note": "Abandoned checkout requested on 2026-11-10; implementation has not yet been verified"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "in_progress",
+          "note": "Implement the abandoned checkout request"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Buyer list and staff recovery panel implemented with App tests and a browser observation; automatic completion remains inconclusive without applicable calibration"
+        },
+        {
+          "date": "2026-11-10",
+          "execution": "verifying",
+          "note": "Re-verified after the corrected web lockfile from TASK-072 was merged into this branch"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-076/run-01/report.json",
+        ".project/evidence/TASK-076/run-02/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-076.md",
+      "criteria": {
+        "AC-WEB-21-1": "inconclusive"
+      }
+    },
+    "TASK-077": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Restyle merged to main in PR 148 and PR 149; follow-ups cover the seller order tabs, the staff notification panel and the contrast of the admin and moderator pages; build and frontend tests pass; the staff pages were scanned against a real backend with a disposable MongoDB; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Visual restyle requested for the whole web client"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Implement the shared design tokens, buyer chrome, home page and staff theme"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Build and tests pass; home, login, product detail and two staff pages observed in Chromium"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Second colour pass converted gradient stops, a purple wallet gradient and inline colours; re-verified with build, tests and a wider set of pages"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Header split into primary actions and an account tab strip; chat, support, assistant and more staff pages observed; moderator logo neutralised"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Own chat bubbles use the brand gradient; order list, wallet, conversation thread and notification panel checked with realistic fixtures"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Fixed the defects found by an independent page-by-page review: shared button set, scoped report styles, overflow, staff palettes and dashboards, status badges"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Bundled the Font Awesome Free solid font so the icons render; task scope amended to allow that one dependency"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Follow-up after merge: fixed mobile and theme defects found by a second review and recorded the findings that were left alone"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Closed four small presentation items left from the second review: dispute modal, timeline current step, moderator sidebar highlight, admin section title"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Seller order list now opens on the Chờ giao tab with two tests; observed the notification panel for a staff account at 1280 and 390 px"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Raised the text contrast of the admin and moderator pages: darker muted greys, Ant Design tokens, preset tag text, chart legend text and filled success buttons; scanned 20 staff pages against the real backend"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-077/run-01/report.json",
+        ".project/evidence/TASK-077/run-02/report.json",
+        ".project/evidence/TASK-077/run-03/report.json",
+        ".project/evidence/TASK-077/run-04/report.json",
+        ".project/evidence/TASK-077/run-05/report.json",
+        ".project/evidence/TASK-077/run-06/report.json",
+        ".project/evidence/TASK-077/run-07/report.json",
+        ".project/evidence/TASK-077/run-08/report.json",
+        ".project/evidence/TASK-077/run-09/report.json",
+        ".project/evidence/TASK-077/run-10/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-077.md",
+      "criteria": {
+        "AC-NFR-USA-02-1": "inconclusive"
+      }
+    },
+    "TASK-078": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Conversational assistant implemented and verified with a mocked provider, a canned-API browser observation and the listing search run against a real MongoDB replica set; no live Gemini call; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Conversational assistant requested on 2026-11-12"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Implement the chat endpoint, the chat screen and their tests"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Chat endpoint with function calling, redaction and local fallback, and the chat screen implemented; backend and frontend suites and the build pass; observed at 360, 1280 and 1920 px with canned responses"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Ran the listing search against a disposable MongoDB replica set with seeded listings and tightened the keyword fallback it showed to be too wide; backend and frontend suites and the build pass"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-078/run-01/report.json",
+        ".project/evidence/TASK-078/run-02/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-078.md",
+      "criteria": {
+        "AC-CHAT-06-1": "inconclusive",
+        "AC-CHAT-06-2": "inconclusive",
+        "AC-WEB-22-1": "inconclusive"
+      }
+    },
+    "TASK-079": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Storefront dark theme merged with the conversational assistant now on main; frontend tests and build pass; the 20 canned-data pages were scanned again in dark mode including the new chat page; the real-backend pass is in run-02; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Dark theme left out of TASK-077 and requested through the standing UI goal"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Add theme tokens, the header switch and the stylesheet sweep"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Added theme tokens, the header switch, the pre-paint script and the stylesheet sweep; tests and build pass; scanned and photographed 20 storefront pages in dark mode"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Observed the storefront in dark and light, and the admin and moderator pages with a dark preference stored, against the real backend with seeded data; fixed the my-listings page, which declared its own light colours"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Merged main (conversational assistant, TASK-078) into the dark theme branch, rebuilt the model files from main, re-applied the colour tokens to the new assistant stylesheet and rescanned the pages in dark mode"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-079/run-01/report.json",
+        ".project/evidence/TASK-079/run-02/report.json",
+        ".project/evidence/TASK-079/run-03/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-079.md",
+      "criteria": {
+        "AC-WEB-23-1": "inconclusive"
+      }
+    },
+    "TASK-080": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "Every icon is now Phosphor: Font Awesome, Ant Design icon imports and glyph icons were converted, Ant Design's own icons go through a local replacement package, and tests keep the old sets out; frontend tests and build pass; pages scanned in both themes and against the real backend for the staff pages; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "New goal: Phosphor icons and Ant Design; icons are the first slice"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Convert Font Awesome, Ant Design icon imports and glyph icons to Phosphor components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Converted Font Awesome, Ant Design icon imports and glyph icons to Phosphor, replaced Ant Design's own icons through a local package, added the policy and icon tests, and scanned the storefront and staff pages"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-080/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-080.md",
+      "criteria": {
+        "AC-WEB-24-1": "inconclusive"
+      }
+    },
+    "TASK-081": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The storefront shell is rebuilt on Ant Design with one theme that follows the light or dark choice and the language; App tests pass and the shell was observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Second slice of the Ant Design goal after the icon set"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Add the shared theme and rebuild the shell with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the shell (top bar, header menus, notifications, help center, floating chat, footer) on Ant Design with one shared theme; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-081/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-081.md",
+      "criteria": {
+        "AC-WEB-25-1": "inconclusive"
+      }
+    },
+    "TASK-082": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The sign-in, registration, recovery and password change pages are rebuilt from Ant Design forms with inline validation; App tests pass and the pages were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Third slice of the Ant Design goal: authentication pages"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild sign-in, registration, recovery and password change with Ant Design forms"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the authentication pages with Ant Design forms and a shared AuthShell; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-082/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-082.md",
+      "criteria": {
+        "AC-WEB-25-2": "inconclusive"
+      }
+    },
+    "TASK-083": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The home page, the product list and the product card are rebuilt from Ant Design components; the new Home tests and the App tests pass and the page was observed in both themes at 390, 1280 and 1920 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Fourth slice of the Ant Design goal: home page and product list"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the home page, product list and product card with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the home page, product list and product card with Ant Design components and removed three unused components; tests and build pass; observed in both themes at 390, 1280 and 1920 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-083/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-083.md",
+      "criteria": {
+        "AC-WEB-25-3": "inconclusive"
+      }
+    },
+    "TASK-084": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The product detail, cart and saved-listings pages are rebuilt from Ant Design components; the new tests and the App tests pass and the pages were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Fifth slice of the Ant Design goal: product detail, cart and saved listings"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the product detail, cart and saved-listings pages with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the product detail, cart and saved-listings pages with Ant Design components and made the frontend tests about five times faster; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-084/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-084.md",
+      "criteria": {
+        "AC-WEB-25-4": "inconclusive"
+      }
+    },
+    "TASK-085": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The listing creation and editing forms and the location selector are rebuilt from Ant Design form components; the new tests and the existing suites pass and the forms were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Sixth slice of the Ant Design goal: listing forms and location selector"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the listing creation and editing forms and the location selector with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the listing creation and editing forms and the location selector with Ant Design form components; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-085/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-085.md",
+      "criteria": {
+        "AC-WEB-25-5": "inconclusive"
+      }
+    },
+    "TASK-086": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The my-listings page is rebuilt from Ant Design components; the new tests and the existing suites pass and the page was observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Seventh slice of the Ant Design goal: my-listings page"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the my-listings page with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the my-listings page with Ant Design components; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-086/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-086.md",
+      "criteria": {
+        "AC-WEB-25-6": "inconclusive"
+      }
+    },
+    "TASK-087": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The wallet, top-up, withdrawal and result pages are rebuilt from Ant Design components; the new tests and the existing suites pass and the pages were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Eighth slice of the Ant Design goal: wallet pages"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the wallet, top-up, withdrawal and result pages with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the wallet, top-up, withdrawal and result pages with Ant Design components; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-087/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-087.md",
+      "criteria": {
+        "AC-WEB-25-7": "inconclusive"
+      }
+    },
+    "TASK-088": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The assistant, chat and support pages are rebuilt from Ant Design components; the existing and new tests pass and the pages were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Ninth slice of the Ant Design goal: assistant, chat and support pages"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the assistant, chat and support pages with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the assistant, chat and support pages with Ant Design components; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-088/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-088.md",
+      "criteria": {
+        "AC-WEB-25-8": "inconclusive"
+      }
+    },
+    "TASK-089": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The account profile, profile editing and seller profile pages are rebuilt from Ant Design components; the new tests and the existing suites pass and the pages were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Tenth slice of the Ant Design goal: profile pages"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the profile, profile editing and seller profile pages with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the profile, profile editing and seller profile pages with Ant Design components and removed legacy global profile styles; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-089/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-089.md",
+      "criteria": {
+        "AC-WEB-25-9": "inconclusive"
+      }
+    },
+    "TASK-090": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The seller reviews list and the rating, report and dispute dialogs are rebuilt from Ant Design components; the new tests and the existing suites pass and the pages were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Eleventh slice of the Ant Design goal: reviews and report dialogs"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the reviews list and the rating, report and dispute dialogs with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the seller reviews list and the rating, report and dispute dialogs with Ant Design components and a shared evidence picker; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-090/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-090.md",
+      "criteria": {
+        "AC-WEB-25-10": "inconclusive"
+      }
+    },
+    "TASK-091": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The buyer and seller order lists, the seller orders page and the abandoned checkout section are rebuilt from Ant Design components; the new tests and the existing suites pass and the pages were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Twelfth slice of the Ant Design goal: order lists"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the buyer and seller order lists, the seller orders page and the abandoned checkout section with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the order lists, the seller orders page and the abandoned checkout section with Ant Design components, replacing the browser prompt, confirm and alerts; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-091/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-091.md",
+      "criteria": {
+        "AC-WEB-25-11": "inconclusive"
+      }
+    },
+    "TASK-092": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The purchase request dialog and inbox, the order payment page and the bank transfer result page are rebuilt from Ant Design components; the new tests and the existing suites pass and the reachable pages were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Thirteenth slice of the Ant Design goal: purchase requests and payment"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the purchase request dialog and inbox, the order payment page and the bank transfer result page with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the purchase request dialog and inbox, the order payment page and the bank transfer result page with Ant Design components, replacing the browser confirm and alerts; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-092/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-092.md",
+      "criteria": {
+        "AC-WEB-25-12": "inconclusive"
+      }
+    },
+    "TASK-093": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The shipment and receipt dialogs are rebuilt from Ant Design components; the new tests and the existing suites pass and both dialogs were observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Fourteenth slice of the Ant Design goal: shipment and receipt dialogs"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the shipment confirmation and receipt confirmation dialogs with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the shipment and receipt dialogs with Ant Design components, replacing the browser confirm and showing the missing-address error; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-093/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-093.md",
+      "criteria": {
+        "AC-WEB-25-13": "inconclusive"
+      }
+    },
+    "TASK-094": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The order detail page and its seller reply, buyer follow-up, return confirmation and cancellation dialogs are rebuilt from Ant Design components; the new tests and the existing suites pass and the page was observed in both themes at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Fifteenth slice of the Ant Design goal: order detail"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the order detail page and its dialogs with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the order detail page and its dialogs with Ant Design components, replacing the browser prompt, confirm and alerts; tests and build pass; observed in both themes at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-094/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-094.md",
+      "criteria": {
+        "AC-WEB-25-14": "inconclusive"
+      }
+    },
+    "TASK-095": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The administrator and staff dashboards, the product management page and their shell are rebuilt from Ant Design components; the new tests and the existing suites pass and the pages were observed at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Sixteenth slice of the Ant Design goal: staff dashboards"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the administrator and staff dashboards and the product management page with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the administrator and staff dashboards, the product management page and their shell with Ant Design components; tests and build pass; observed at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-095/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-095.md",
+      "criteria": {
+        "AC-WEB-25-15": "inconclusive"
+      }
+    },
+    "TASK-096": {
+      "execution": "verifying",
+      "relevance": "current",
+      "detail": "The administrator sidebar, header and revenue report, the route guard loading screens and the page error screen are rebuilt from Ant Design components; the new tests and the existing suites pass and the shell and report were observed at 390 and 1280 px; automatic completion remains inconclusive without applicable calibration",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "execution": "todo",
+          "note": "Seventeenth slice of the Ant Design goal: administrator shell and revenue report"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "in_progress",
+          "note": "Rebuild the administrator sidebar, header and revenue report, the route guard loading screens and the page error screen with Ant Design components"
+        },
+        {
+          "date": "2026-11-12",
+          "execution": "verifying",
+          "note": "Rebuilt the administrator shell and revenue report, the route guard loading screens and the page error screen with Ant Design components and removed the legacy admin stylesheet and unrouted dashboard; tests and build pass; observed at 390 and 1280 px"
+        }
+      ],
+      "evidence": [
+        ".project/evidence/TASK-096/run-01/report.json"
+      ],
+      "implementation": "docs/implement/IMPL-TASK-096.md",
+      "criteria": {
+        "AC-WEB-25-16": "inconclusive"
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+.withdrawal-container {
+  max-width: 1040px;
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+.withdrawal-container .ant-typography {
+  margin: 0;
+}
+
+.withdrawal-container h1.ant-typography {
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.withdrawal-container .withdrawal-section h2.ant-typography,
+.withdrawal-container .withdrawal-section h3.ant-typography,
+.withdrawal-container .withdrawal-notice h3.ant-typography {
+  font-size: 18px;
+}
+
+.withdrawal-container h4.ant-typography {
+  font-size: 15px;
+}
+
+.withdrawal-loading {
+  padding: 56px 16px;
+}
+
+.withdrawal-header {
+  margin-bottom: 20px;
+}
+
+.withdrawal-header .back-btn.ant-btn {
+  padding-left: 0;
+}
+
+.withdrawal-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 20px;
+  align-items: start;
+}
+
+.withdrawal-form {
+  display: grid;
+  gap: 20px;
+}
+
+.withdrawal-section.ant-card,
+.withdrawal-notice.ant-card {
+  border-color: var(--hairline);
+  border-radius: var(--radius-xl);
+}
+
+.balance-info .ant-statistic-content {
+  color: var(--brand-text);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.balance-submeta {
+  margin-top: 8px;
+}
+
+.warning-text {
+  margin-bottom: 16px;
+}
+
+.withdrawal-form .total-amount {
+  color: var(--brand-text);
+}
+
+.withdrawal-notice ul {
+  margin: 0 0 12px;
+  padding-left: 18px;
+}
+
+.withdrawal-notice__link.ant-btn {
+  padding-left: 0;
+}
+
+.withdrawal-history {
+  margin-top: 16px;
+}
+
+.withdrawal-history__header {
+  margin-bottom: 12px;
+}
+
+.withdrawal-history__item.ant-card {
+  border-color: var(--hairline);
+}
+
+.withdrawal-history__details {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+@media (max-width: 960px) {
+  .withdrawal-content {
+    grid-template-columns: 1fr;
+  }
+}

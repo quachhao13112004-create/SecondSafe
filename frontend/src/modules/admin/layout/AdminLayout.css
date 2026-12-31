@@ -1,0 +1,193 @@
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.admin-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  margin-left: 280px;
+  transition: margin-left 0.3s ease;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.admin-overlay {
+  display: none;
+}
+
+.admin-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  height: 100vh;
+  border-right: 1px solid #e5e7eb;
+  background: #fff;
+  overflow-y: auto;
+  transition: transform 0.3s ease;
+}
+
+.admin-sidebar__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 20px 16px 12px;
+}
+
+.admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-brand-text,
+.admin-sidebar__user-info,
+.admin-header__title-wrap,
+.admin-header__account > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.admin-brand-badge.ant-avatar {
+  background: #111827;
+  font-weight: 700;
+}
+
+.admin-sidebar__close {
+  display: none;
+}
+
+.admin-sidebar__user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 16px 12px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #f9fafb;
+}
+
+.admin-sidebar .admin-sidebar__menu.ant-menu-root.ant-menu-inline {
+  flex: 1;
+  border-inline-end: 0;
+  padding: 0 8px 16px;
+}
+
+.admin-sidebar__menu .ant-menu-item {
+  height: auto;
+  padding-block: 8px;
+  line-height: 1.35;
+}
+
+.admin-sidebar__menu .ant-menu-item a {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-sidebar__desc {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 12px;
+}
+
+.admin-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 70px;
+  padding: 0 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+}
+
+.admin-header__left,
+.admin-header__right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.admin-header__menu-btn {
+  display: none;
+}
+
+.admin-header__badge.ant-avatar {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.admin-header__user-btn.ant-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: auto;
+  padding: 4px 8px;
+}
+
+.admin-header__account {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 0;
+  cursor: default;
+}
+
+@media (max-width: 768px) {
+  .admin-main {
+    margin-left: 0;
+  }
+
+  .admin-sidebar {
+    transform: translateX(-100%);
+  }
+
+  .admin-sidebar--open {
+    transform: translateX(0);
+  }
+
+  .admin-sidebar__close,
+  .admin-header__menu-btn {
+    display: inline-flex;
+  }
+
+  .admin-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: block;
+    background: rgba(0, 0, 0, 0.4);
+  }
+
+  .admin-header {
+    padding: 0 12px;
+  }
+
+  .admin-header__subtitle,
+  .admin-header__role-chip,
+  .admin-header__user-name {
+    display: none;
+  }
+
+  .admin-content {
+    padding: 12px;
+  }
+}

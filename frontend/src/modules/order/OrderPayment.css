@@ -1,0 +1,124 @@
+.order-payment-container {
+  padding-top: 28px;
+  padding-bottom: 48px;
+}
+
+.order-payment-container .ant-typography {
+  margin: 0;
+}
+
+.order-payment-container h1.ant-typography {
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.order-payment-header {
+  margin-bottom: 18px;
+}
+
+.order-payment-loading {
+  padding: 56px 16px;
+}
+
+.payment-card.ant-card {
+  height: 100%;
+  border-color: var(--hairline);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+}
+
+.payment-card .ant-card-head-title h2.ant-typography {
+  font-size: 18px;
+}
+
+.payment-product {
+  margin: 16px 0;
+  padding: 12px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-md);
+  background: var(--fill-subtle);
+}
+
+.payment-product img {
+  flex: none;
+  width: 84px;
+  height: 84px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+}
+
+.payment-product__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.payment-product__text h3.ant-typography {
+  font-size: 16px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.payment-section-title.ant-typography {
+  margin: 18px 0 10px;
+  font-size: 15px;
+}
+
+.payment-total {
+  color: var(--brand-text);
+  font-size: 18px;
+}
+
+.payment-method {
+  padding: 12px 14px;
+  border: 1px solid var(--brand-text);
+  border-radius: var(--radius-md);
+  background: var(--fill-subtle);
+}
+
+.payment-method__logo {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  background: #fff;
+  object-fit: contain;
+}
+
+.payment-method__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.payment-method__info h5.ant-typography {
+  font-size: 15px;
+}
+
+.payment-method__check {
+  flex: none;
+  color: var(--brand-text);
+  font-size: 20px;
+}
+
+.payment-secure {
+  margin-top: 16px;
+}
+
+.payment-actions {
+  margin-top: 18px;
+}
+
+.payment-notice {
+  margin-top: 24px;
+}
+
+.payment-notice ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+.payment-secure .ant-alert-title,
+.payment-notice .ant-alert-title {
+  font-weight: 600;
+}

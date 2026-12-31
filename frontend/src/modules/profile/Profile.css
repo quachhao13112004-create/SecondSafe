@@ -1,0 +1,72 @@
+.profile-container {
+  max-width: 960px;
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+.profile-container .ant-typography {
+  margin: 0;
+}
+
+.profile-container h1.ant-typography {
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.profile-container h2.ant-typography {
+  font-size: 18px;
+}
+
+.profile-loading {
+  padding: 56px 16px;
+}
+
+.profile-header {
+  margin-bottom: 24px;
+}
+
+.profile-content {
+  display: grid;
+  gap: 20px;
+}
+
+.profile-card.ant-card {
+  border-color: var(--hairline);
+  border-radius: var(--radius-xl);
+}
+
+.profile-avatar-section {
+  margin-bottom: 20px;
+}
+
+.profile-avatar-section .avatar-info h3.ant-typography {
+  font-size: 20px;
+}
+
+.profile-avatar-section .user-email {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.profile-review-count {
+  font-weight: 400;
+}
+
+.profile-info .ant-descriptions-item-label {
+  width: 140px;
+}
+
+.quick-actions .action-item {
+  display: block;
+  color: inherit;
+}
+
+.quick-actions .ant-card {
+  border-color: var(--hairline);
+  text-align: center;
+}
+
+.quick-actions .ant-card svg {
+  color: var(--brand-text);
+  font-size: 26px;
+}

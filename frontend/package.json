@@ -1,0 +1,57 @@
+{
+  "name": "secondsafe-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "axios": "^1.4.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.10.0",
+    "react-scripts": "5.0.1",
+    "socket.io-client": "^4.8.1",
+    "antd": "^6.3.2",
+    "firebase": "^12.11.0",
+    "dayjs": "^1.11.13",
+    "recharts": "^3.8.1",
+    "@phosphor-icons/react": "2.1.10",
+    "@ant-design/icons": "file:./vendor/ant-design-icons"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1"
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^@rc-component/([^/]+)/(locale|generate)/(.*)$": "<rootDir>/node_modules/@rc-component/$1/lib/$2/$3",
+      "^@rc-component/picker/(generate|interface)$": "<rootDir>/node_modules/@rc-component/picker/lib/$1"
+    },
+    "transformIgnorePatterns": [
+      "node_modules/(?!(axios|@ant-design)/)"
+    ]
+  },
+  "author": "Lecoeurdelest",
+  "license": "UNLICENSED"
+}

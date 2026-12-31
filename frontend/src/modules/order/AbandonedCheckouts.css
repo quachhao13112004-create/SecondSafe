@@ -1,0 +1,61 @@
+.abandoned-checkouts {
+  margin-top: 24px;
+}
+
+.abandoned-checkouts__card.ant-card {
+  border-color: #f5c26b;
+  border-radius: var(--radius-xl);
+  background: var(--surface-2);
+  box-shadow: var(--shadow-card);
+}
+
+.abandoned-checkouts .ant-typography {
+  margin: 0;
+}
+
+.abandoned-checkouts h2.ant-typography {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.abandoned-checkouts__error {
+  margin-bottom: 12px;
+}
+
+.abandoned-checkouts__list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.abandoned-checkouts__item {
+  padding: 12px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.abandoned-checkouts__image {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-md, 10px);
+  background: var(--fill-subtle);
+  object-fit: cover;
+}
+
+.abandoned-checkouts__body {
+  display: flex;
+  flex: 1 1 220px;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.abandoned-checkouts__body > a {
+  color: var(--ink);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}

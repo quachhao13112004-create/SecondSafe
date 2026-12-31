@@ -1,0 +1,42 @@
+.admin-products__filters.ant-card {
+  margin-bottom: 16px;
+}
+
+.admin-products__filters .ant-form-item {
+  margin-bottom: 0;
+}
+
+.admin-products__field {
+  flex: 1 1 240px;
+}
+
+.admin-products__feedback {
+  margin-bottom: 16px;
+}
+
+.admin-products__state {
+  padding: 40px 0;
+}
+
+.admin-products__item img {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--fill-subtle);
+  object-fit: cover;
+}
+
+.admin-products__item a {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.admin-products__category.ant-typography {
+  font-size: 12px;
+}
+
+.admin-products__pagination {
+  margin-top: 20px;
+}

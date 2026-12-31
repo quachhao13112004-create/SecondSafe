@@ -1,0 +1,117 @@
+.wallet-container {
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+.wallet-container .ant-typography {
+  margin: 0;
+}
+
+.wallet-container h1.ant-typography {
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.wallet-container h2.ant-typography {
+  font-size: 18px;
+}
+
+.wallet-loading {
+  padding: 40px 16px;
+}
+
+.wallet-header {
+  margin-bottom: 20px;
+}
+
+.balance-card.ant-card,
+.transactions-section.ant-card {
+  border-color: var(--hairline);
+  border-radius: var(--radius-xl);
+}
+
+.balance-card {
+  margin-bottom: 20px;
+}
+
+.balance-main .ant-statistic-content {
+  color: var(--brand-text);
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.balance-stats {
+  margin-top: 20px;
+}
+
+.stat-item .ant-statistic-content {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.stat-item--highlight .ant-statistic-content {
+  color: var(--warning, #d48806);
+}
+
+.transaction-filters .filter-select {
+  min-width: 150px;
+}
+
+.transaction-filters .filter-input {
+  width: 150px;
+}
+
+.transaction-item.ant-card {
+  border-color: var(--hairline);
+  border-radius: var(--radius-lg);
+}
+
+.transaction-icon.ant-avatar {
+  flex: 0 0 auto;
+  background: var(--fill-subtle);
+  color: var(--ink);
+}
+
+.transaction-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.transaction-extra {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+
+.bank-info__holder {
+  margin-left: 10px;
+}
+
+.transaction-amount {
+  flex: 0 0 auto;
+  text-align: right;
+}
+
+.transaction-amount .amount.ant-typography {
+  font-size: 16px;
+}
+
+.wallet-pagination {
+  margin-top: 20px;
+}
+
+@media (max-width: 560px) {
+  .transaction-item__body {
+    flex-wrap: wrap;
+  }
+
+  .transaction-amount {
+    align-items: flex-start;
+    width: 100%;
+    text-align: left;
+  }
+}

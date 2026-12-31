@@ -1,0 +1,14 @@
+.address-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.address-fields .ant-form-item {
+  margin-bottom: 12px;
+}
+
+.address-fields__note {
+  display: block;
+  overflow-wrap: anywhere;
+}

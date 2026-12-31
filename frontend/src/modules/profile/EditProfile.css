@@ -1,0 +1,44 @@
+.edit-profile-container {
+  max-width: 760px;
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+.edit-profile-container .ant-typography {
+  margin: 0;
+}
+
+.edit-profile-container h1.ant-typography {
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.edit-profile-container h2.ant-typography {
+  font-size: 18px;
+}
+
+.edit-profile-loading {
+  padding: 56px 16px;
+}
+
+.edit-profile-header {
+  margin-bottom: 20px;
+}
+
+.edit-profile-header .back-button.ant-btn {
+  padding-left: 0;
+}
+
+.edit-profile-form {
+  display: grid;
+  gap: 20px;
+}
+
+.edit-profile-section.ant-card {
+  border-color: var(--hairline);
+  border-radius: var(--radius-xl);
+}
+
+.edit-profile-section .location-selector {
+  grid-template-columns: 1fr;
+}

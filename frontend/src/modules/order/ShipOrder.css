@@ -1,0 +1,48 @@
+.ship-order-heading.ant-typography {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.ship-order-summary {
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-md);
+  background: var(--fill-subtle);
+}
+
+.ship-order-form .shipping-address-panel {
+  margin-bottom: 24px;
+  padding: 14px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-md);
+}
+
+.shipping-address-panel .ant-typography {
+  margin: 0;
+}
+
+.shipping-address-panel h5.ant-typography {
+  font-size: 15px;
+}
+
+.shipping-default-preview {
+  margin-top: 12px;
+}
+
+.shipping-custom {
+  margin-top: 14px;
+}
+
+.ship-order-error {
+  margin-bottom: 12px;
+}
+
+.shipping-notice {
+  margin-top: 20px;
+}
+
+.shipping-notice ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}

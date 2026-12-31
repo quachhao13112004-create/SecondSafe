@@ -1,0 +1,72 @@
+.topup-container {
+  max-width: 880px;
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+.topup-container .ant-typography {
+  margin: 0;
+}
+
+.topup-container h1.ant-typography {
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.topup-container .topup-section h2.ant-typography,
+.topup-container .topup-section h3.ant-typography {
+  font-size: 18px;
+}
+
+.topup-header {
+  margin-bottom: 20px;
+}
+
+.topup-header .back-btn.ant-btn {
+  padding-left: 0;
+}
+
+.topup-form {
+  display: grid;
+  gap: 20px;
+}
+
+.topup-section.ant-card,
+.security-notice.ant-alert {
+  border-color: var(--hairline);
+  border-radius: var(--radius-xl);
+}
+
+.topup-form .total-amount {
+  color: var(--brand-text);
+}
+
+.topup-method .topup-method__logo {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  object-fit: contain;
+}
+
+.topup-method .topup-method__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.topup-method .topup-method__info h4.ant-typography {
+  font-size: 15px;
+}
+
+.topup-method .topup-method__check {
+  color: var(--success, #38a169);
+  font-size: 22px;
+}
+
+.security-notice {
+  margin-top: 20px;
+}
+
+.security-notice ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}

@@ -1,0 +1,196 @@
+.support-page {
+  min-height: 65vh;
+  padding-top: 34px;
+  padding-bottom: 42px;
+}
+
+.support-page .ant-typography {
+  margin: 0;
+}
+
+.support-page h1.ant-typography {
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.support-page__heading {
+  margin-bottom: 20px;
+}
+
+.support-page .support-page__heading h1.ant-typography {
+  margin-top: 4px;
+}
+
+.support-page__eyebrow.ant-typography {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--brand-text);
+  font-size: var(--font-size-sm);
+  letter-spacing: 0.08em;
+}
+
+.support-page__error {
+  margin-bottom: 16px;
+}
+
+.support-layout {
+  display: grid;
+  grid-template-columns: minmax(250px, 340px) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.support-inbox.ant-card,
+.support-thread.ant-card {
+  min-width: 0;
+  border-color: var(--hairline);
+  border-radius: var(--radius-xl);
+}
+
+.support-thread.ant-card {
+  min-height: 560px;
+}
+
+.support-thread.ant-card > .ant-card-body {
+  display: flex;
+  min-height: 560px;
+  flex-direction: column;
+  padding: 0;
+}
+
+.support-new {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.support-inbox__list {
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.support-inbox__item.ant-btn {
+  display: grid;
+  justify-content: stretch;
+  height: auto;
+  gap: 4px;
+  padding: 10px 14px;
+  text-align: left;
+  white-space: normal;
+}
+
+.support-inbox__item.ant-btn > span {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.support-inbox__item small {
+  opacity: 0.8;
+}
+
+.support-thread__header {
+  min-height: 58px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.support-thread__header .ant-tag {
+  margin-left: 8px;
+}
+
+.support-thread .ant-empty {
+  margin: auto;
+  padding: 28px;
+}
+
+.support-messages {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 390px;
+  margin: 0;
+  padding: 16px;
+  overflow: auto;
+  list-style: none;
+}
+
+.support-messages li:not([aria-hidden]) {
+  display: grid;
+  width: fit-content;
+  max-width: min(80%, 560px);
+  gap: 4px;
+  padding: 10px 13px;
+  border-radius: 14px 14px 14px 4px;
+  background: var(--fill-subtle);
+  color: var(--ink);
+}
+
+.support-messages li.is-mine {
+  align-self: flex-end;
+  border-radius: 14px 14px 4px 14px;
+  background: rgba(255, 59, 59, 0.14);
+}
+
+.support-message__sender,
+.support-messages time {
+  color: var(--text-2);
+  font-size: 11px;
+}
+
+.support-messages p {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.support-messages time {
+  justify-self: end;
+}
+
+.support-compose.ant-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 14px;
+  border-top: 1px solid var(--hairline);
+}
+
+.support-compose .ant-input {
+  flex: 1;
+}
+
+.support-page__privacy.ant-typography {
+  margin-top: 12px;
+  font-size: var(--font-size-sm);
+}
+
+.support-page .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .support-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .support-inbox__list {
+    max-height: 210px;
+  }
+
+  .support-thread.ant-card,
+  .support-thread.ant-card > .ant-card-body {
+    min-height: 360px;
+  }
+
+  .support-compose.ant-form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

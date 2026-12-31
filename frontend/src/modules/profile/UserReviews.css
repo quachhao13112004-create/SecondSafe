@@ -1,0 +1,18 @@
+.user-reviews-container {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.user-reviews__header {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.user-reviews-container .ant-typography {
+  margin: 0;
+}
+
+.user-reviews-container h1.ant-typography {
+  font-size: 28px;
+  line-height: 1.25;
+}

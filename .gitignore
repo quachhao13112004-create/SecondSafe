@@ -1,0 +1,33 @@
+# Environment
+.env
+.env.*
+!.env.example
+*-credentials.env
+.vercel
+
+# Dependencies
+node_modules/
+
+# Logs and coverage
+logs/
+*.log
+coverage/
+frontend/build/
+
+# Keep dependency-heavy audit listings local; commit compact summaries instead.
+/.project/evidence/**/preservation.txt
+
+# Runtime uploads (keep folder structure only)
+backend/uploads/**
+!backend/uploads/**/
+!backend/uploads/**/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
